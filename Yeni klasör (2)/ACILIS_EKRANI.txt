@@ -1,0 +1,43 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║          🏨  KONUK360 - AKILLI OTEL ASISTANI  🏨           ║
+║                                                              ║
+║                    HIZLI BASLANGIC                          ║
+║                                                              ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                              ║
+║  📌 1. ILK KURULUM (Sadece Bir Kez)                        ║
+║     → KUR.bat dosyasina cift tiklayin                       ║
+║                                                              ║
+║  📌 2. UYGULAMAYI BASLAT                                    ║
+║     → CALISTIR.bat dosyasina cift tiklayin                  ║
+║                                                              ║
+║  📌 3. TARAYICIDA AÇ                                        ║
+║     → http://localhost:3000                                 ║
+║                                                              ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                              ║
+║  🔗 MISAFIR SAYFASI:                                        ║
+║     http://localhost:3000                                   ║
+║                                                              ║
+║  🔗 PERSONEL GIRIS:                                         ║
+║     http://localhost:3000/staff/login                       ║
+║                                                              ║
+║  🔑 GIRIS BILGILERI:                                        ║
+║     Kullanici Adi: admin                                    ║
+║     Sifre: admin123                                         ║
+║                                                              ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                              ║
+║  ⚠️  NODE.JS GEREKLI                                        ║
+║     Eger Node.js yuklu degilse:                            ║
+║     https://nodejs.org/ adresinden yukleyin                ║
+║                                                              ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                              ║
+║  ✅  Basit ve Hizli!                                        ║
+║  ✅  Tek Tiklama ile Calisir!                               ║
+║  ✅  Otomatik Tarayici Acilisi!                             ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
